@@ -273,7 +273,7 @@
               <i class="fa-solid fa-file-lines"></i>
               <span>Resume Summary</span>
             </button>
-            <a href="https://drive.google.com/file/d/1NxRU0__FroGt5topjqoSa7k9pdYtap9q/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="px-4 py-3 rounded-xl bg-emerald-500/10 hover:bg-emerald-500/20 text-emerald-600 dark:text-emerald-300 font-mono text-xs border border-emerald-500/30 flex items-center gap-2 transition">
+            <a href="https://drive.google.com/file/d/17Canxt_5w4xkwzZaiaZkw4y2TDqfSOeV/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="px-4 py-3 rounded-xl bg-emerald-500/10 hover:bg-emerald-500/20 text-emerald-600 dark:text-emerald-300 font-mono text-xs border border-emerald-500/30 flex items-center gap-2 transition">
               <i class="fa-solid fa-file-pdf"></i>
               <span>My Resume</span>
             </a>
@@ -978,13 +978,53 @@
           <h2 class="text-3xl sm:text-4xl font-bold text-slate-900 dark:text-white mt-1">Featured Projects</h2>
         </div>
         <p class="text-sm text-slate-500 dark:text-slate-400 font-mono">
-          Blockchain integrity systems & Cloud-connected IoT automation
+          Fintech ledger systems, blockchain integrity & IoT automation
         </p>
       </div>
 
       <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
 
-        <!-- Project 1: VoteSecured -->
+        <!-- Project 1: Ledger & Reconciliation API -->
+        <div class="glow-hover rounded-2xl bg-white/90 dark:bg-slate-900/85 border border-slate-200 dark:border-slate-800 p-6 sm:p-8 flex flex-col justify-between shadow-lg hover:border-amber-500/50 transition group lg:col-span-2">
+          <div class="space-y-5">
+            <div class="flex items-center justify-between gap-2">
+              <div class="flex items-center gap-3">
+                <div class="w-11 h-11 rounded-xl bg-amber-500/10 border border-amber-500/30 flex items-center justify-center text-amber-500 text-lg">
+                  <i class="fa-solid fa-scale-balanced"></i>
+                </div>
+                <div>
+                  <span class="text-xs font-mono text-amber-600 dark:text-amber-400 font-semibold">FINTECH & BACKEND SYSTEMS</span>
+                  <h3 class="text-2xl font-bold text-slate-900 dark:text-white group-hover:text-amber-500 transition">Ledger & Reconciliation API</h3>
+                </div>
+              </div>
+              <span class="font-mono text-xs px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 border border-slate-200 dark:border-slate-700">Nov 2026 – Present</span>
+            </div>
+            <div class="px-3.5 py-2 rounded-xl bg-amber-500/5 border border-amber-500/20 text-xs font-mono text-amber-600 dark:text-amber-300 flex items-center gap-2">
+              <i class="fa-solid fa-code"></i>
+              <span>Double-Entry Ledger • Idempotent Posting • Statement Reconciliation</span>
+            </div>
+            <ul class="space-y-2.5 text-sm sm:text-base text-slate-600 dark:text-slate-300">
+              <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-emerald-500 mt-1 text-xs"></i><span>Built a <strong>double-entry ledger API</strong> with idempotent transaction posting (Idempotency-Key), JWT auth, and money stored in paise to avoid float errors.</span></li>
+              <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-emerald-500 mt-1 text-xs"></i><span>Implemented <strong>bank-statement reconciliation</strong>: CSV import with matched / unmatched / duplicate detection and mismatch reporting.</span></li>
+              <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-emerald-500 mt-1 text-xs"></i><span>Dockerized with <strong>PostgreSQL + Redis + Celery</strong> worker; pytest suite and GitHub Actions CI covering double-entry, idempotency and reconciliation.</span></li>
+            </ul>
+          </div>
+          <div class="pt-6 mt-6 border-t border-slate-100 dark:border-slate-800/80 space-y-4">
+            <div class="flex flex-wrap gap-2">
+              <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-xs font-mono bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-200/70 dark:border-slate-700"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" alt="FastAPI" class="w-3.5 h-3.5 object-contain" />FastAPI</span>
+              <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-xs font-mono bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-200/70 dark:border-slate-700"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" class="w-3.5 h-3.5 object-contain" />PostgreSQL</span>
+              <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-xs font-mono bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-200/70 dark:border-slate-700"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlalchemy/sqlalchemy-original.svg" alt="SQLAlchemy" class="w-3.5 h-3.5 object-contain" />SQLAlchemy</span>
+              <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-xs font-mono bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-200/70 dark:border-slate-700"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" alt="Docker" class="w-3.5 h-3.5 object-contain" />Docker</span>
+              <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-xs font-mono bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-200/70 dark:border-slate-700"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg" alt="Redis" class="w-3.5 h-3.5 object-contain" />Redis / Celery</span>
+            </div>
+            <div class="flex flex-col sm:flex-row gap-3">
+              <button onclick="openProjectModal('ledger')" class="flex-1 py-2.5 px-4 rounded-xl bg-amber-500/10 hover:bg-amber-600 text-amber-600 dark:text-amber-300 hover:text-white font-mono text-xs font-semibold border border-amber-500/30 transition flex items-center justify-center gap-2 no-print"><i class="fa-solid fa-diagram-project"></i><span>Inspect System Architecture & Workflow</span></button>
+              <a href="https://github.com/arrrpits/ledger-reconciliation-api" target="_blank" rel="noopener noreferrer" class="flex-1 py-2.5 px-4 rounded-xl bg-slate-900 dark:bg-slate-800 hover:bg-slate-700 text-white font-mono text-xs font-semibold border border-slate-700 transition flex items-center justify-center gap-2 no-print"><i class="fa-brands fa-github"></i><span>View on GitHub</span></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2: VoteSecured -->
         <div class="glow-hover rounded-2xl bg-white/90 dark:bg-slate-900/85 border border-slate-200 dark:border-slate-800 p-6 sm:p-8 flex flex-col justify-between shadow-lg hover:border-indigo-500/50 transition group">
           <div class="space-y-5">
             <!-- Top Row -->
@@ -1077,7 +1117,7 @@
           </div>
         </div>
 
-        <!-- Project 2: EcoSphere -->
+        <!-- Project 3: EcoSphere -->
         <div class="glow-hover rounded-2xl bg-white/90 dark:bg-slate-900/85 border border-slate-200 dark:border-slate-800 p-6 sm:p-8 flex flex-col justify-between shadow-lg hover:border-emerald-500/50 transition group">
           <div class="space-y-5">
             <!-- Top Row -->
@@ -1523,7 +1563,7 @@
       help: `<span class="text-indigo-400 font-semibold">Available Commands:</span><br/>
       • <span class="text-amber-300">skills</span>     — List technical languages, frameworks & cloud tools<br/>
       • <span class="text-amber-300">experience</span> — View Accenture & Cognitree engineering roles<br/>
-      • <span class="text-amber-300">projects</span>   — Inspect VoteSecured & EcoSphere IoT<br/>
+      • <span class="text-amber-300">projects</span>   — Inspect Ledger API, VoteSecured & EcoSphere<br/>
       • <span class="text-amber-300">dsa</span>        — Competitive programming & 1000+ problems stat<br/>
       • <span class="text-amber-300">education</span>  — View B.Tech CSE (IoT) @ PSIT details<br/>
       • <span class="text-amber-300">contact</span>    — Show email & phone number<br/>
@@ -1542,8 +1582,9 @@
          ↳ Stateless Python CLI framework, Flask/SQLAlchemy REST microservice on Linux.`,
 
       projects: `<span class="text-emerald-400 font-semibold">[Featured Projects]</span><br/>
-      1. <strong>VoteSecured</strong> (React, Node.js, Ethereum, Truffle) — Team Lead (4 devs)<br/>
-      2. <strong>EcoSphere IoT Smart Greenhouse</strong> (Python, Embedded C, IoT Cloud)`,
+      1. <strong>Ledger & Reconciliation API</strong> (FastAPI, PostgreSQL, Docker, Celery) — Fintech backend<br/>
+      2. <strong>VoteSecured</strong> (React, Node.js, Ethereum, Truffle) — Team Lead (4 devs)<br/>
+      3. <strong>EcoSphere IoT Smart Greenhouse</strong> (Python, Embedded C, IoT Cloud)`,
 
       dsa: `<span class="text-amber-300 font-semibold">★ Achievement Unlocked:</span> Solved <strong>1000+ algorithmic problems</strong> across LeetCode, HackerRank, CodeChef, and GeeksforGeeks.`,
 
@@ -1617,6 +1658,22 @@
 
     // 6. Project Architecture Modal
     const projectDetails = {
+      ledger: {
+        title: "Ledger & Reconciliation API — Fintech Backend Architecture",
+        content: `
+          <div class="p-4 rounded-xl bg-slate-100 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 font-mono text-xs space-y-2">
+            <div class="text-amber-500 font-bold">// Transaction Flow</div>
+            <div>[Client + Idempotency-Key] ➔ [FastAPI + JWT] ➔ [Double-Entry Posting] ➔ [PostgreSQL]</div>
+            <div>[CSV Statement] ➔ [Celery / Redis Import] ➔ [Reconciliation Engine] ➔ [Match Report]</div>
+          </div>
+          <ul class="space-y-2 list-disc pl-5">
+            <li><strong>Double-Entry Integrity:</strong> Every transaction posts balanced debit/credit legs; money stored in paise (integer minor units) to avoid float errors.</li>
+            <li><strong>Idempotency:</strong> Retrying with the same Idempotency-Key returns the existing transaction — never double-posts.</li>
+            <li><strong>Reconciliation:</strong> Statement import with matched / unmatched / duplicate detection and mismatch reporting.</li>
+            <li><strong>Engineering:</strong> Docker Compose (PostgreSQL + Redis + Celery), pytest suite, GitHub Actions CI, web dashboard.</li>
+          </ul>
+        `
+      },
       votesecured: {
         title: "VoteSecured — Blockchain Voting System Architecture",
         content: `
@@ -1710,7 +1767,7 @@
     const paletteActions = [
       { label: 'Jump to Experience (Accenture & Cognitree)', icon: 'fa-briefcase', action: () => { location.hash = '#experience'; } },
       { label: 'Jump to Skills & 1000+ DSA Achievements', icon: 'fa-code', action: () => { location.hash = '#skills'; } },
-      { label: 'Jump to Featured Projects (VoteSecured & EcoSphere)', icon: 'fa-diagram-project', action: () => { location.hash = '#projects'; } },
+      { label: 'Jump to Featured Projects (Ledger API, VoteSecured & EcoSphere)', icon: 'fa-diagram-project', action: () => { location.hash = '#projects'; } },
       { label: 'Jump to Education (PSIT B.Tech CSE IoT)', icon: 'fa-graduation-cap', action: () => { location.hash = '#education'; } },
       { label: 'Copy Email (arpitsingh0029@gmail.com)', icon: 'fa-copy', action: () => { copyText('arpitsingh0029@gmail.com', 'Email copied!'); } },
       { label: 'Copy Phone (+91-7985115881)', icon: 'fa-phone', action: () => { copyText('+91-7985115881', 'Phone copied!'); } },
